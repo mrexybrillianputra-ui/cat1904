@@ -1,0 +1,3 @@
+@extends('layouts.app') @section('title','Login Admin')
+@section('content')<div class="row justify-content-center"><div class="col-md-5"><div class="card p-4"><h2 class="fw-bold">Admin Login</h2><p class="text-secondary">Masuk untuk mengelola kegiatan dan kode akses.</p><form method="post" action="{{route('admin.authenticate')}}">@csrf
+<label class="form-label">Username</label><input class="form-control mb-3" name="username" required><label class="form-label">Password</label><input class="form-control mb-3" type="password" name="password" required><button class="btn btn-primary w-100">Login Admin</button>@error('username')<p class="text-danger mt-2">{{$message}}</p>@enderror</form></div></div></div>@endsection
